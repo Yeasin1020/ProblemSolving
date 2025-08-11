@@ -8,9 +8,7 @@ const people = [
 
 
 function getMaleNames(people) {
-	return people
-		.filter(person => person.gender !== "female")
-		.map(person => person.name);
+	return people.filter(person => person.gender !== "female").map(person => person.name);
 }
 
 const result = getMaleNames(people);
